@@ -5,8 +5,8 @@ Here are first steps to install vr
 3. build maven project 'vr-plugin'  
 4. build maven project 'vain-ruling'  
 5. build maven project 'eniso-info'  
-6. run/deploy maven project 'eniso-info'  
-7. application will start using an embedded derby database instance   
+6. run/deploy maven project 'eniso-info-web'  
+7. application will start using an embedded derby database instance (by default, you can change this later)  
 8. All should be okkay, just connect as login="admin" and password="admin" for default credentials  
 
 

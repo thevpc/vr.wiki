@@ -24,5 +24,7 @@ should simply be bound to a reference of type AppCompany (here teacherProfileSet
       value="#{teacherProfileSettingsCtrl.model.item.company}" 
       converter="#{vr.entityObjConverter('AppCompany')}">
 <f:selectItems value="#{vr.entitySelectItems('AppCompany',true,false)}"/>
+<p:ajax listener="#{teacherProfileSettingsCtrl.onValueChangeChange}" update=":formToUpdate"/>
+
 </p:selectOneMenu>
 ```

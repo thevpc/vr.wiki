@@ -22,7 +22,9 @@ should simply be bound to a reference of type AppCompany (here teacherProfileSet
 ```html
 <p:selectOneMenu class="form-control vr-form-control" id="company"
       value="#{teacherProfileSettingsCtrl.model.item.company}" 
-      converter="#{vr.entityObjConverter('AppCompany')}">
+      converter="#{vr.entityObjConverter('AppCompany')}"
+      filter="true" filterMatchMode="contains"
+>
 <f:selectItems value="#{vr.entitySelectItems('AppCompany',true,false)}"/>
 <p:ajax listener="#{teacherProfileSettingsCtrl.onValueChangeChange}" update=":formToUpdate"/>
 

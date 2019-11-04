@@ -64,3 +64,8 @@ should simply be bound to a reference of type AppCompany (here teacherProfileSet
 
                                                         </p:tooltip>
 ```
+
+## Widget calendar
+```html
+<p:calendar  style="margin-left: 5px;margin-top: 5px" inputStyleClass="form-control"
+                                             value="#{myBorrowableEquipmentsCtrl.model.fromDate}" />

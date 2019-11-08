@@ -12,7 +12,7 @@ nuts
 ```
 nuts install vr-box
 ```
-### create folder to generate project
+### run vr-box
 ```
 mkdir my-project
 cd my-project
